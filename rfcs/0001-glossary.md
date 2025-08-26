@@ -1,6 +1,5 @@
 # RFC: 0001 - Glossary
 
-
 - **Start Date:** 2025-08-26
 - **Status:** Draft
 - **Author(s):** Fabrice Schaub
